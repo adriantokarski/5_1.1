@@ -11,6 +11,13 @@ class Main {
       for (Student current : students) {
         System.out.println(current.ToString());
       }
+
+      var found = s.findStudentByName("Krzysztof");
+      if (found != null) {
+        System.out.println("Znaleziono: " + found.ToString());
+      } else {
+        System.out.println("Nie znaleziono studenta.");
+      }
     } catch (IOException e) {
 
     }
